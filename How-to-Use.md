@@ -46,7 +46,7 @@ Then, we’ll create the Door script. This will have two functions, one that Ope
     }
 Once these two objects are in the scene, select the Button object to see its signal in the editor. Drag your Door object into the “Target” slot, and a drop menu will appear. This allows the user to chose which function on Door should be called when the button is pressed.
 
-![](https://drive.google.com/file/d/0B4J0TbyRWyCaTGJoNWs1aE4tZ0U/preview)
+![](https://lh3.googleusercontent.com/lC45tmP4sKkLN5dQ5IyXculBJV1AlvEk1a5XbJA20kAlzoFr49hKljrdOl2kDrHBYA3RztgLmHpRFMw=w1896-h921)
 Simple as that!
 
 ### Sending Information
